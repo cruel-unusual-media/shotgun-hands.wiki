@@ -5,7 +5,7 @@ We have an accessible custom level editor which allows anyone to create levels f
 * Quick introduction
 
 
-Before you start reading the introduction, it is important you have read the [Godot Installation Guide](Godot-Installation-Guide) and the Github guide<link>.
+Before you start reading the introduction, it is important you have read the [Godot Installation Guide](Godot-Installation-Guide) and the [Github Guide](Github-Guide).
 
 
 ## Introduction
