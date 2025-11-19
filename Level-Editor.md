@@ -1,5 +1,3 @@
-# The Level Editor
-
 NOTE: For technical specifications about the level editor, visit _.
 
 We have an accessible custom level editor which allows anyone to create levels for the game.
