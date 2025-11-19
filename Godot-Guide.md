@@ -9,11 +9,7 @@ Godot is the game engine we use to build Shotgun Hands. It is open source, light
 
 Opening the executable should throw you into the project manager. If that is the case, you have successfully "installed" Godot! That's it!
 
-***
-
 If you already have Github set up, you can clone the repository and open it in Godot. If not, and you just want to take a look in Godot, create a new project. The settings you pick do not matter.
-
-***
 
 # Using Godot
 
