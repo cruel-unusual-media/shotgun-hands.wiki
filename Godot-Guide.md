@@ -15,11 +15,11 @@ If you already have Github set up, you can clone the repository and open it in G
 
 
 
-#Using Godot
+# Using Godot
 
 Opening a project will land you in this interface:
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/357a0143-1902-42cb-b811-09e32e52e97a" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/357a0143-1902-42cb-b811-09e32e52e97a" />
 
 This is the main Godot interface. From here you will be doing most of your work. Let's go through the important parts.
 
