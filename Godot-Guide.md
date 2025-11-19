@@ -25,4 +25,6 @@ This is the main Godot interface. From here you will be doing most of your work.
 
 1. The Scene Tree
 <img width="279" height="503" alt="image" src="https://github.com/user-attachments/assets/b39f535f-335a-4816-97aa-7ef6b3571f83" />
+This is where the nodes in the current scene are displayed. Nodes are object that can be hierarchically organised. This results in parent-child-relations. A "child" is a node that belongs to another node, and the "parent" is the node that owns the "child". In the following example, the upper node is the parent and the lower node is the child. Their relation is visualized by their height in the scene tree and the line with a sharp corner connecting the two:
+<img width="279" height="503" alt="image" src="https://github.com/user-attachments/assets/df9e8477-07f9-486e-be71-7520c51b842f" />
 
