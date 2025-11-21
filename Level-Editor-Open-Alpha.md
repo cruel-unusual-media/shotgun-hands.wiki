@@ -48,3 +48,32 @@ Here, select `origin/level-editor`:
 Once you have done that, your game files will automatically update. Now we can open the project with Godot.
 
 ## 3. Opening the project in Godot
+
+This is the last step. First, open Godot. You'll get booted into this screen:
+
+<img width="1137" height="819" alt="image" src="https://github.com/user-attachments/assets/6bc96ad1-ccd5-4a88-b241-5d9aea6cb186" />
+
+But for you it will be empty (if you just installed Godot). To open the project files for the editor, press "Import" on the top bar:
+
+<img width="543" height="238" alt="image" src="https://github.com/user-attachments/assets/734b3f34-6e08-4b93-8a36-19d3e5f67063" />
+
+Now, navigate to where you told Github to put the game project files. Open the `shotgun-hands` folder and open the `project.godot` file. This will open the project in Godot.
+Now you'll find yourself in a screen like this:
+
+<img width="1020" height="500" alt="image" src="https://github.com/user-attachments/assets/d9c40216-d24f-4cc3-bd29-6481f7ca46dc" />
+
+In the top bar of your screen, press `SGH Level Editor`: 
+
+<img width="1338" height="209" alt="image" src="https://github.com/user-attachments/assets/9497c900-aa1e-4d28-893b-c09fa96bc5c4" />
+
+Congratulations! You have successfully opened the level editor. From here, you can play around yourself, or follow the [Level Editor Guide](Level-Editor).
+
+
+
+# Giving Feedback
+
+If you find anything that bothers you, or you think should be changed (or you see any red messages in the output panel!!!!), you can contact `@mathiaseetkoekjes` on discord. Make it clear what the issue is and try to provide screenshots. Any feedback you have is greatly appreciated! 
+
+Be careful to only submit relevant feedback, though. Current relevant feedback points are mainly about UI and UX; how the editor feels to use, how clear it is, and how it looks. Things like "I cannot add enemies" are not relevant. Those features will come later.
+
+Thank you very much for taking the time to try out the editor. If you have any questions/issues, let me know on Discord (`@mathiaseetkoekjes`)
