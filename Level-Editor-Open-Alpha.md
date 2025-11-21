@@ -9,7 +9,7 @@ To get started, you need to have:
 
 If you meet all the above requirements, it's time to get started.
 
-# 1. Clone the repository
+## 1. Clone the repository
 
 Cloning is the process of downloading a github project to your own device. If you want to use the editor, you'll need to download the files that belong to the editor. To do this, you need to open the Github Desktop app. When you have this opened, press on the "Current Repository" tab in the top left on the screen:
 
@@ -28,3 +28,23 @@ Select a place that you want to store the project on your computer in the text b
 <img width="498" height="162" alt="image" src="https://github.com/user-attachments/assets/836c9882-5de6-442d-b95e-cda601832d98" />
 
 When you are ready, press "Clone".
+
+## 2. Fetch the right branch
+
+A branch is a sort of "parallel project" which hasn't been incorporated into the main files. Since the editor will not be a part of the final game, the editor gets its separate branch. To retrieve the files from this branch, we need to "pull" that branch.
+
+You'll now find yourself in a menu like this:
+
+<img width="1180" height="675" alt="image" src="https://github.com/user-attachments/assets/08dbf925-a887-482a-a581-f33aef33a3a7" />
+
+Go to the top bar and press the tab that says "Current branch":
+
+<img width="418" height="265" alt="image" src="https://github.com/user-attachments/assets/82cdb423-5202-4251-8c99-cb11008f729b" />
+
+Here, select `origin/level-editor`:
+
+<img width="423" height="657" alt="image" src="https://github.com/user-attachments/assets/d00eca3c-622b-44a0-ae1a-4605e8400748" />
+
+Once you have done that, your game files will automatically update. Now we can open the project with Godot.
+
+## 3. Opening the project in Godot
