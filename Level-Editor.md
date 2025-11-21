@@ -8,6 +8,8 @@ Before you start reading the introduction, it is important you have read the [Go
 ## Introduction
 This will be a longer bit of text, but will teach you everything you need to know to create solid levels for Shotgun Hands. If you want a condensed version to get started quicker, you can also read the Quick Introduction<put link here>.
 
+### Opening the editor
+
 When you open our Godot project, you will see this bar at the top of your screen:
 
 <img width="615" height="67" alt="image" src="https://github.com/user-attachments/assets/c2d1241c-9ffb-4b95-8031-d1ad491ac4a5" />
@@ -15,3 +17,7 @@ When you open our Godot project, you will see this bar at the top of your screen
 These are different workspaces. If you want to build levels, you will need to be in the `SGH Level Editor` workspace. What a surprise! So, click that button.
 
 <img width="1274" height="627" alt="image" src="https://github.com/user-attachments/assets/d7130164-aabb-449f-adb6-c0dc78ec3c9c" />
+
+### Playing your level
+
+Playing and testing your level is as simple as pressing F6. This will launch a game window where you can play your level like it will be played in the final game. If you want to stop playing, press alt+F4 (Not trolling you!).
