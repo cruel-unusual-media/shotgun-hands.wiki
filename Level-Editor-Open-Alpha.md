@@ -15,7 +15,7 @@ Cloning is the process of downloading a github project to your own device. If yo
 
 <img width="302" height="187" alt="image" src="https://github.com/user-attachments/assets/5389d70f-6549-406d-b97a-db5254c61baa" />
 
-This will open up a list. Next to the "Filter" text box, you'll see the "add" button. Press it and select "Clone Repository":
+This will open up a list. Next to the "Filter" text box, you'll see the "Add" button. Press it and select "Clone Repository":
 
 <img width="242" height="231" alt="image" src="https://github.com/user-attachments/assets/edad6a06-429b-40c8-839d-31fdf06aafc3" />
 
@@ -23,7 +23,7 @@ In this window, press "URL". Then, copy-paste the link to this repository (`http
 
 <img width="490" height="146" alt="image" src="https://github.com/user-attachments/assets/d04e7e8f-a58d-4c9a-af7d-d345656f8b92" />
 
-Select a place that you want to store the project on your computer in the text box below. It does not matter where that is, as long as Godot can access it. Keep in mind that it'll automatically add `shotgun-hands` behind the path you selected. You should have something like this:
+Select a place that you want to store the project on your computer in the text box below. It does not matter where that is, as long as Godot can access it. Keep in mind that it'll automatically add `shotgun-hands` behind the paths you select. You should have something like this:
 
 <img width="498" height="162" alt="image" src="https://github.com/user-attachments/assets/836c9882-5de6-442d-b95e-cda601832d98" />
 
