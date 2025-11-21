@@ -21,6 +21,6 @@ This will open up a list. Next to the "Filter" text box, you'll see the "add" bu
 
 In this window, press "URL". Then, copy-paste the link to this repository (`https://github.com/cruel-unusual-media/shotgun-hands`) in this text box:
 
-<img width="490" height="146" alt="image" src="https://github.com/user-attachments/assets/5356a58a-c186-4643-9754-23007c10eab3" />
+<img width="490" height="146" alt="image" src="https://github.com/user-attachments/assets/d04e7e8f-a58d-4c9a-af7d-d345656f8b92" />
 
-Select a place that you want to store the project on your computer in the text box below. It does not matter where that is, as long as Godot can access it.
+Select a place that you want to store the project on your computer in the text box below. It does not matter where that is, as long as Godot can access it. When you have done all this, press "Clone".
