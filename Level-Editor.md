@@ -26,7 +26,7 @@ If you want an emptier screen, with less annoying docks, you can press this butt
 
 This will remove both side docks. You can also remove the bottom dock by pressing on the currently selected label again.
 
-<img width="1399" height="400" alt="image" src="https://github.com/user-attachments/assets/8d8029de-4048-42fc-9bd6-c87460f75353" />
+<img width="1399" height="350" alt="image" src="https://github.com/user-attachments/assets/8d8029de-4048-42fc-9bd6-c87460f75353" />
 
 This will leave you with a nice, large workspace.
 
