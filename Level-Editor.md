@@ -20,7 +20,7 @@ These are different workspaces. If you want to build levels, you will need to be
 
 ## Saving your level
 
-Saving your level can be done by pressing `ctrl+S`
+Saving your level can be done by pressing `ctrl+S`.
 
 ## Playing your level
 
