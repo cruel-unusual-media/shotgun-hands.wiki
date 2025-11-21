@@ -18,6 +18,11 @@ These are different workspaces. If you want to build levels, you will need to be
 
 <img width="1274" height="627" alt="image" src="https://github.com/user-attachments/assets/d7130164-aabb-449f-adb6-c0dc78ec3c9c" />
 
+## Saving your level
+
+Saving your level can be done by pressing `ctrl+S`
+
 ## Playing your level
 
-Playing and testing your level is as simple as pressing F6. This will launch a game window where you can play your level like it will be played in the final game. If you want to stop playing, press alt+F4 (Not trolling you!).
+Playing and testing your level is as simple as pressing `F6`. This will launch a game window where you can play your level like it will be played in the final game. If you want to stop playing, press `alt+F4` (Not trolling you!).
+Playing your level automatically saves it as well.
