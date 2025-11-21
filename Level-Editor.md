@@ -18,6 +18,18 @@ These are different workspaces. If you want to build levels, you will need to be
 
 <img width="1274" height="627" alt="image" src="https://github.com/user-attachments/assets/d7130164-aabb-449f-adb6-c0dc78ec3c9c" />
 
+## Customizing the workspace
+
+If you want an emptier screen, with less annoying docks, you can press this button in the top right of the screen:
+
+<img width="470" height="319" alt="image" src="https://github.com/user-attachments/assets/96a06b24-d462-4192-ae73-d2a797f6a620" />
+
+This will remove both side docks. You can also remove the bottom dock by pressing on the currently selected label again.
+
+<img width="1399" height="558" alt="image" src="https://github.com/user-attachments/assets/8d8029de-4048-42fc-9bd6-c87460f75353" />
+
+This will leave you with a nice, large workspace.
+
 ## Saving your level
 
 Saving your level can be done by pressing `ctrl+S`.
