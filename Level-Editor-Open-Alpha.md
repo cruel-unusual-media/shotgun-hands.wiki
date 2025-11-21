@@ -19,7 +19,7 @@ This will open up a list. Next to the "Filter" text box, you'll see the "add" bu
 
 <img width="242" height="231" alt="image" src="https://github.com/user-attachments/assets/edad6a06-429b-40c8-839d-31fdf06aafc3" />
 
-In this window, press "URL". Then, copy-paste the link to this repository in this text box:
+In this window, press "URL". Then, copy-paste the link to this repository (`https://github.com/cruel-unusual-media/shotgun-hands`) in this text box:
 
 <img width="490" height="146" alt="image" src="https://github.com/user-attachments/assets/5356a58a-c186-4643-9754-23007c10eab3" />
 
