@@ -11,7 +11,7 @@ If you meet all the above requirements, it's time to get started.
 
 ## 1. Clone the repository
 
-Cloning is the process of downloading a github project to your own device. If you want to use the editor, you'll need to download the files that belong to the editor. To do this, you need to open the Github Desktop app. When you have this opened, press on the "Current Repository" tab in the top left on the screen:
+Cloning is the process of downloading a github project to your own device. If you want to use the editor, you'll need to download the game project files. To do this, you need to open the Github Desktop app. When you have this opened, press on the "Current Repository" tab in the top left on the screen:
 
 <img width="302" height="187" alt="image" src="https://github.com/user-attachments/assets/5389d70f-6549-406d-b97a-db5254c61baa" />
 
