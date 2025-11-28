@@ -30,6 +30,8 @@ This will remove both side docks. You can also remove the bottom dock by pressin
 
 This will leave you with a nice, large workspace. Keep in mind that to edit the properties of some objects, you need to have the inspector dock (the right one) open.
 
+## Building your level
+
 ## Saving your level
 
 Saving your level can be done by pressing `ctrl+S`.
