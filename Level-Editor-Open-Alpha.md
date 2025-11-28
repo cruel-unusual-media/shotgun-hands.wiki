@@ -85,7 +85,7 @@ There are a few bugs present that we already know the existence of. If you find 
 Bugs:
 
  * Tile painting gets offset
- * * This happens when your mouse enters the lower left, upper right, or upper left quarters relative to the room origin (The red-green hatch thing). Stay in the lower right quarter.
+   * This happens when your mouse enters the lower left, upper right, or upper left quarters relative to the room origin (The red-green hatch thing). Stay in the lower right quarter.
 
 
 Error messages:
