@@ -28,7 +28,7 @@ This will remove both side docks. You can also remove the bottom dock by pressin
 
 <img width="1399" height="350" alt="image" src="https://github.com/user-attachments/assets/8d8029de-4048-42fc-9bd6-c87460f75353" />
 
-This will leave you with a nice, large workspace.
+This will leave you with a nice, large workspace. Keep in mind that to edit the properties of some objects, you need to have the inspector dock (the right one) open.
 
 ## Saving your level
 
