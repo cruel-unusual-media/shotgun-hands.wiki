@@ -74,13 +74,20 @@ Congratulations! You have successfully opened the level editor. From here, you c
 
 If you find anything that bothers you, or you think should be changed (or you see any red messages in the output panel!!!!), you can contact `@mathiaseetkoekjes` on discord. Make it clear what the issue is and try to provide screenshots. Any feedback you have is greatly appreciated! 
 
-Be careful to only submit relevant feedback, though. Current relevant feedback points are mainly about UI and UX; how the editor feels to use, how clear it is, and how it looks. Things like "I cannot add enemies" are not relevant. Those features will come later.
+Be careful to only submit relevant feedback, though. Current relevant feedback points are mainly about UI and UX; how the editor feels to use, how clear it is, and how it looks. Things like "I cannot add enemies" are not relevant. Those features will come later. Please check the Known issues and errors section before submitting feedback.
 
 Thank you very much for taking the time to try out the editor. If you have any questions/issues, let me know on Discord (`@mathiaseetkoekjes`)
 
-# Known issues
+# Known issues and errors
 
 There are a few bugs present that we already know the existence of. If you find these, don't report them:
 
+Bugs:
+
  * Tile painting gets offset
  * * This happens when your mouse enters the lower left, upper right, or upper left quarters relative to the room origin (The red-green hatch thing). Stay in the lower right quarter.
+
+
+Error messages:
+ * `core/variant/variant_parser.cpp:2187 - Max recursion reached`
+    * This error is harmless, and it may appear when saving your level. With increasing level complexity, the amount of times this error is printed also increases drastically. I have no idea what causes it. Just ignore it.
