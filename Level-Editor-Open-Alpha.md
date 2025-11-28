@@ -77,3 +77,10 @@ If you find anything that bothers you, or you think should be changed (or you se
 Be careful to only submit relevant feedback, though. Current relevant feedback points are mainly about UI and UX; how the editor feels to use, how clear it is, and how it looks. Things like "I cannot add enemies" are not relevant. Those features will come later.
 
 Thank you very much for taking the time to try out the editor. If you have any questions/issues, let me know on Discord (`@mathiaseetkoekjes`)
+
+# Known issues
+
+There are a few bugs present that we already know the existence of. If you find these, don't report them:
+
+ * Tile painting gets offset
+ * * This happens when your mouse enters the lower left, upper right, or upper left quarters relative to the room origin (The red-green hatch thing). Stay in the lower right quarter.
