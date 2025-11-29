@@ -93,4 +93,4 @@ Error messages:
     * This error is harmless, and it may appear when saving your level. With increasing level complexity, the amount of times this error is printed also increases drastically. I have no idea what causes it. Just ignore it.
 
  * `Node not found: "" (relative to "bla bla bla...").`
-   * This error is also harmless, it appears when you don't have a room selected. When you create a room or select one, this message should stop being printed.
+   * This error is also harmless, it may appear when you don't have a room selected. When you create a room or (re)select one, this message should stop being printed.
