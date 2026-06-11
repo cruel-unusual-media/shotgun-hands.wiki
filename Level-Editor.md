@@ -28,7 +28,7 @@ This will remove both side docks. You can also remove the bottom dock by pressin
 
 <img width="1399" height="350" alt="image" src="https://github.com/user-attachments/assets/8d8029de-4048-42fc-9bd6-c87460f75353" />
 
-This will leave you with a nice, large workspace. Keep in mind that to edit the properties of some objects, you need to have the inspector dock (the right one) open.
+This will leave you with a nice, large workspace. Keep in mind that to edit the properties of some objects, you need to have the inspector dock (the one on the right side) open.
 
 ## Building your level
 
@@ -38,5 +38,5 @@ Saving your level can be done by pressing `ctrl+S`.
 
 ## Playing your level
 
-Playing and testing your level is as simple as pressing `F6`. This will launch a game window where you can play your level like it will be played in the final game. If you want to stop playing, press `alt+F4` (Not trolling you!).
+Playing and testing your level is as simple as pressing `F6`. This will launch a game window where you can play your level like it will be played in the final game. If you want to stop playing, press `alt+F4` to kill the game window.
 Playing your level automatically saves it as well.
